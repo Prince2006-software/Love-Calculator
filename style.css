@@ -1,0 +1,61 @@
+ body{
+    background-color:rgb(230, 42, 105);
+    font-family: 'Lucida Calligraphy', 'Brush Script MT', cursive;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+.container {
+     background-color: rgb(224, 116, 134);
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 10px 0 20px rgb(236, 143, 143);
+    text-align: center;
+    border: 3px solid rgb(129, 54, 54);
+}
+h2 {
+    font-family: 'Great Vibes', 'Brush Script MT', cursive;
+    color: #b10357;
+    font-size: 45px;
+    margin-top: -20px;
+}
+.love-calculator{
+    margin-top: 50px;
+}
+
+label{
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #630b35;
+}
+input[type="text"]{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    color: #791c49;
+}
+.button-row {
+    display: inline-flex;
+    gap: 100px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+button{
+    background-color: rgb(250, 60, 60);
+    border: none;
+    padding: 10px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#result{
+    margin-top: 20px;
+    color: rgb(102, 4, 50);
+    font-size: 20px;
+}
